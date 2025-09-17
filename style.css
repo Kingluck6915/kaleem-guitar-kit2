@@ -1,0 +1,69 @@
+html,body{
+    background-color: black;
+    text-align: center;
+    
+}
+h1{
+    font-size: 5rem;
+    color: white;
+    text-align: center;
+    text-shadow: 3px 0 yellow;
+    
+}
+footer{
+    color: white;
+}
+.set {
+  margin: 10% auto;
+}
+.gitt {
+
+  border: 10px solid #29aa22;
+  font-size: 5rem;
+  font-family: 'Arvo', cursive;
+  line-height: 2;
+  font-weight: 900;
+  color: #e81616;
+  text-shadow: 3px 0 #ab2678;
+  border-radius: 20px;
+  display: inline-block;
+  width: 150px;
+  height: 150px;
+  text-align: center;
+  margin: 10px;
+  background-color: white;
+}
+.w {
+  background-image: url("./w-guitar_200x200.jpg");
+
+}
+
+.a {
+  background-image: url("./a-guitar_200x200.jpg");
+
+}
+
+.s {
+  background-image: url("./s-guitar_200x200.jpg");
+
+}
+
+.d {
+  background-image: url("./d-guitar_200x200.jpg");
+
+}
+
+.j {
+  background-image: url("./j-guitar_200x200.jpg");
+
+}
+
+.k {
+  background-image: url("./k-guitar_200x200.jpg");
+
+}
+
+.l {
+  background-image: url("./l-guitar_200x200.jpg");
+
+}
